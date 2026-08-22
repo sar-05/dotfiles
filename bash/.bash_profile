@@ -37,9 +37,12 @@ fi
 if command -v w3m >/dev/null; then
 	export W3M_DIR="${XDG_DATA_HOME}/w3m"
 fi
+if command -v stow >/dev/null; then
+  export STOW_DIR="${HOME}/Repos/dotfiles"
+fi
 
 export INPUTRC="${XDG_CONFIG_HOME}/readline/inputrc"
-export XCURSOR_PATH="${XDG_DATA_HOME}/icons"
+export XCURSOR_PATH="${XCURSOR_PATH}:${XDG_DATA_HOME}/icons"
 
 # mpd music directory and unix socket
 if command -v mpd >/dev/null; then
