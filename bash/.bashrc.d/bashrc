@@ -33,6 +33,7 @@ fi
 if command -v bat >/dev/null; then
   export BAT_THEME=vague
   export LESSCOLORIZER='bat --color=always --style=plain'
+  export LESS=-R
 fi
 
 alias ls='ls --color=auto'
@@ -79,7 +80,8 @@ if command -v opencode >/dev/null; then
   export PATH=/home/sar/.opencode/bin:$PATH
 fi
 
-source ~/Repos/qmk_firmware/util/qmk_tab_complete.sh
+# qmk completions
+[ -f ~/Repos/qmk_firmware/util/qmk_tab_complete.sh ] && . ~/Repos/qmk_firmware/util/qmk_tab_complete.sh
 
 # shell wrapper to change the current working directory when exiting Yazi
 command -v yazi >/dev/null && function y() {
