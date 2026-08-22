@@ -10,3 +10,4 @@ Name=Foot Client
 GenericName=Terminal
 X-TerminalArgAppId=--app-id
 Comment=A wayland native terminal emulator (client)
+Hidden=True
