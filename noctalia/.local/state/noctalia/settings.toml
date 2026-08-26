@@ -158,6 +158,12 @@ path = "/home/sar/Pictures/Wallpapers/beyza-yurtkuran-G_Bf3feWyAk-unsplash.jpg"
 [wallpaper.monitors.eDP-1]
 path = "/home/sar/Pictures/Wallpapers/beyza-yurtkuran-G_Bf3feWyAk-unsplash.jpg"
 
+[[wallpaper.favorite]]
+custom_palette = "Vague"
+palette_source = "custom"
+path = "/home/sar/Pictures/Wallpapers/beyza-yurtkuran-G_Bf3feWyAk-unsplash.jpg"
+theme_mode = "dark"
+
 [widget.clipboard]
 enabled = false
 
