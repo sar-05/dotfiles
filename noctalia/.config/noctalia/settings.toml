@@ -1,5 +1,3 @@
-config_version = 12
-
 [audio]
 enable_overdrive = true
 
@@ -67,9 +65,6 @@ behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
     enabled = true
     timeout = 360.0
 
-[location]
-address = "Reynosa, Mexico"
-
 [lockscreen]
 fingerprint = false
 
@@ -89,6 +84,8 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
     cx = 768.0
     cy = 771.0
     output = "eDP-1"
+    placement_height = 864.0
+    placement_width = 1536.0
     rotation = 0.0
     type = "login_box"
 
@@ -110,15 +107,16 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
 
 [notification]
 filter_order = [ "filter" ]
-offset_x = 14
-offset_y = 14
+scale = 0.90
+offset_x = 5
+offset_y = 35
 
 [osd]
 offset_y = 18
 position = "bottom_center"
 
 [plugins]
-auto_update = false
+auto_update = "none"
 enabled = [ "lux/ideapad-conservation-mode" ]
 
 [shell]
@@ -126,7 +124,6 @@ avatar_path = "/home/sar/Pictures/profile/shell_big.svg"
 button_borders = false
 card_borders = false
 clipboard_auto_paste = "off"
-clipboard_enabled = false
 launch_apps_as_systemd_services = true
 polkit_agent = true
 
@@ -140,29 +137,12 @@ polkit_agent = true
     borders = false
 
 [theme]
-builtin = "Rosé Pine"
-community_palette = "Rose Pine Alt"
 custom_palette = "Vague"
+mode = "dark"
 source = "custom"
-wallpaper_scheme = "m3-content"
 
     [theme.templates]
     builtin_ids = [ "gtk3", "gtk4", "niri" ]
-
-[wallpaper.default]
-path = "/home/sar/Pictures/Wallpapers/beyza-yurtkuran-G_Bf3feWyAk-unsplash.jpg"
-
-[wallpaper.last]
-path = "/home/sar/Pictures/Wallpapers/beyza-yurtkuran-G_Bf3feWyAk-unsplash.jpg"
-
-[wallpaper.monitors.eDP-1]
-path = "/home/sar/Pictures/Wallpapers/beyza-yurtkuran-G_Bf3feWyAk-unsplash.jpg"
-
-[[wallpaper.favorite]]
-custom_palette = "Vague"
-palette_source = "custom"
-path = "/home/sar/Pictures/Wallpapers/beyza-yurtkuran-G_Bf3feWyAk-unsplash.jpg"
-theme_mode = "dark"
 
 [widget.clipboard]
 enabled = false
@@ -198,3 +178,7 @@ occupied_color = "on_surface"
 pill_scale = 0.40000000000000002
 scale = 1.2
 show_labels = false
+
+[hooks]
+battery_charging = "noctalia msg caffeine-enable"
+battery_discharging = "noctalia msg caffeine-disable"
