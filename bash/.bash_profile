@@ -42,7 +42,6 @@ if command -v stow >/dev/null; then
 fi
 
 export INPUTRC="${XDG_CONFIG_HOME}/readline/inputrc"
-export XCURSOR_PATH="${XCURSOR_PATH}:${XDG_DATA_HOME}/icons"
 
 # mpd music directory and unix socket
 if command -v mpd >/dev/null; then
