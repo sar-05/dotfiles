@@ -43,7 +43,7 @@ alias tldr='tldr --pager'
 alias get-conservation-mode='cat /sys/bus/platform/drivers/ideapad_acpi/VPC2004:00/conservation_mode'
 # allow alias to be expanded when defined
 # shellcheck disable=SC2139
-alias wget=wget --hsts-file="${XDG_DATA_HOME}/wget-hsts"
+alias wget="wget --hsts-file=${XDG_DATA_HOME}/wget-hsts"
 
 # interactive prompt coloring based on last exit code
 PROMPT_DIRTRIM=2
