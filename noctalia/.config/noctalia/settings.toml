@@ -16,8 +16,6 @@ padding = 0
 radius = 0
 radius_bottom_left = 4
 radius_bottom_right = 4
-reserve_space = false
-smart_auto_hide = true
 start = [ "workspaces", "spacer_2", "media" ]
 thickness = 25
 
