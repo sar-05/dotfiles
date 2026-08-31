@@ -148,6 +148,9 @@ source = "custom"
     [theme.templates]
     builtin_ids = [ "gtk3", "gtk4", "niri" ]
 
+[wallpaper]
+directory = "~/.local/share/backgrounds"
+
 [widget.bluetooth]
 enabled = false
 
