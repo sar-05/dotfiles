@@ -5,14 +5,15 @@ enable_overdrive = true
 enabled = true
 
 [bar.default]
+scale = 0.90
 capsule = true
 capsule_fill = "surface"
 end = [ "tray", "notifications", "network", "bluetooth", "volume", "brightness", "battery", "control-center", "session" ]
 margin_ends = 0
 padding = 0
 radius = 0
-radius_bottom_left = 3
-radius_bottom_right = 3
+radius_bottom_left = 4
+radius_bottom_right = 4
 reserve_space = false
 smart_auto_hide = true
 start = [ "workspaces", "spacer_2", "media" ]
@@ -147,8 +148,14 @@ source = "custom"
     [theme.templates]
     builtin_ids = [ "gtk3", "gtk4", "niri" ]
 
+[widget.bluetooth]
+enabled = false
+
 [widget.clipboard]
 enabled = false
+
+[widget.clock]
+format = "{:%d %b   %H:%M}"
 
 [widget.launcher]
 enabled = false
