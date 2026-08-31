@@ -108,7 +108,7 @@ binds {
 
     // Suggested binds for running programs: terminal, app launcher, screen locker.
     Mod+Return hotkey-overlay-title="Open a Terminal: kitty" { spawn "kitty"; }
-    Mod+B { spawn "helium"; }
+    Mod+F { spawn "helium"; }
 
     // Volume keys mappings for PipeWire & WirePlumber.
     XF86AudioRaiseVolume allow-when-locked=true { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "0.1+" "-l" "1.5"; }
@@ -181,8 +181,8 @@ binds {
     Mod+Ctrl+R { reset-window-height; }
 
     // Expand the focused column to space not taken up by other fully visible columns.
-    Mod+F { expand-column-to-available-width; }
-    Mod+M { maximize-window-to-edges; }
+    Mod+M { expand-column-to-available-width; }
+    Mod+Shift+M { maximize-window-to-edges; }
 
     // Center all fully visible columns on screen.
     Mod+C { center-visible-columns; }
@@ -226,6 +226,7 @@ binds {
     Mod+Comma { spawn-sh "noctalia msg settings-toggle"; }
     Mod+Shift+P { spawn-sh "noctalia msg panel-toggle session" ; }
     Mod+V { spawn-sh "noctalia msg panel-toggle clipboard" ; }
+    Mod+B { spawn-sh "noctalia msg bar-toggle"; }
 }
 
 include "noctalia.kdl"
