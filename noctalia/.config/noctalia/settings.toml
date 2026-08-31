@@ -1,6 +1,9 @@
 [audio]
 enable_overdrive = true
 
+[backdrop]
+enabled = true
+
 [bar.default]
 capsule = true
 capsule_fill = "surface"
