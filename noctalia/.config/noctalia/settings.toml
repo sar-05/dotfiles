@@ -1,3 +1,5 @@
+config_version = 13
+
 [audio]
 enable_overdrive = true
 
