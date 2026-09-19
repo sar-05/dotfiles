@@ -113,7 +113,6 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
 filter_order = [ "filter" ]
 scale = 0.90
 offset_x = 5
-offset_y = 35
 
 [osd]
 offset_y = 18
@@ -179,6 +178,10 @@ type = "spacer"
 
 [widget.tray]
 drawer = true
+
+[widget.volume.actions]
+scroll_down = "volume-down 5"
+scroll_up = "volume-up 5"
 
 [widget.wallpaper]
 enabled = false
