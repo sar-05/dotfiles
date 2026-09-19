@@ -55,4 +55,9 @@ if [ -z "${SSH_CONNECTION}" ]; then
 fi
 
 # source .bashrc if it exists
+# shellcheck disable=SC1091
 [ -f "${HOME}/.bashrc" ] && . "${HOME}/.bashrc"
+
+# if [ "$(tty)" == '/dev/tty1' ]; then
+#   exec niri-session -l 2>/dev/null
+# fi

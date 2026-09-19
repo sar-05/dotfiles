@@ -75,10 +75,10 @@ if command -v zk >/dev/null; then
 export ZK_NOTEBOOK_DIR="${HOME}/Documents/notebook"
 fi
 
-# opencode binary
-if command -v opencode >/dev/null; then
-  export PATH=/home/sar/.opencode/bin:$PATH
-fi
+# # opencode binary
+# if command -v opencode >/dev/null; then
+#   export PATH=/home/sar/.opencode/bin:$PATH
+# fi
 
 # qmk completions
 [ -f ~/Repos/qmk_firmware/util/qmk_tab_complete.sh ] && . ~/Repos/qmk_firmware/util/qmk_tab_complete.sh
