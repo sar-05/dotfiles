@@ -51,10 +51,8 @@ layout {
     }
 }
 
-
-
 // spawn noctalia at startup
-spawn-at-startup "noctalia"
+// spawn-at-startup "noctalia"
 
 hotkey-overlay {
     // Disable the "Important Hotkeys" pop-up at startup.
@@ -67,7 +65,7 @@ prefer-no-csd
 // You can change the path where screenshots are saved.
 // A ~ at the front will be expanded to the home directory.
 // The path is formatted with strftime(3) to give you the screenshot date and time.
-screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
+screenshot-path "~/Pictures/screenshots/Screenshot_%Y%m%d-%H%M%S.png"
 
 // https://niri-wm.github.io/niri/Configuration:-Window-Rules
 // Open the Firefox picture-in-picture player as floating by default.
@@ -97,6 +95,11 @@ window-rule {
     min-width 100
 }
 
+window-rule {
+    match app-id="com.sar.rmpc"
+    open-floating true
+}
+
 layer-rule {
   match namespace="^noctalia-backdrop"
   place-within-backdrop true
@@ -107,8 +110,8 @@ binds {
     Mod+Shift+Slash { show-hotkey-overlay; }
 
     // Suggested binds for running programs: terminal, app launcher, screen locker.
-    Mod+Return hotkey-overlay-title="Open a Terminal: kitty" { spawn "kitty"; }
-    Mod+F { spawn "helium"; }
+    Mod+Return hotkey-overlay-title="Open a Terminal: wezterm" { spawn "focus_or_launch" "org.wezfurlong.wezterm" "wezterm"; }
+    Mod+F hotkey-overlay-title="Open a Browser: Helium" { spawn "focus_or_launch" "helium"; }
 
     // Volume keys mappings for PipeWire & WirePlumber.
     XF86AudioRaiseVolume allow-when-locked=true { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "0.05+" "-l" "1.5"; }
@@ -184,8 +187,10 @@ binds {
     Mod+M { expand-column-to-available-width; }
     Mod+Shift+M { maximize-window-to-edges; }
 
+
+    Mod+C { center-column; }
     // Center all fully visible columns on screen.
-    Mod+C { center-visible-columns; }
+    // Mod+Shift+C { center-visible-columns; }
 
     // Finer width adjustments.
     Mod+Minus { set-column-width "-10%"; }
