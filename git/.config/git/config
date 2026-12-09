@@ -1,0 +1,14 @@
+[user]
+	email = sebastian.alighierir@uanl.edu.mx
+	name = Sebastian Alighieri
+	signingkey = ~/.ssh/github_signing.pub
+[gpg]
+	format = ssh
+[commit]
+	gpgsign = true
+[init]
+	defaultBranch = main
+[tag]
+	gpgsign = true
+[gpg "ssh"]
+	allowedSignersFile = ~/.ssh/allowed_signers
