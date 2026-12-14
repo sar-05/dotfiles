@@ -8,6 +8,11 @@ Keywords=shell;prompt;command;commandline;
 
 Name=Foot Client
 GenericName=Terminal
-X-TerminalArgAppId=--app-id
 Comment=A wayland native terminal emulator (client)
+
+X-TerminalArgAppId=--app-id
+X-TerminalArgTitle=--title=
+X-TerminalArgDir=--working-directory=
+X-TerminalArgHold=--hold
+
 Hidden=True
