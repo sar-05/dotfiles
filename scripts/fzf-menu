@@ -1,3 +1,0 @@
-#!/usr/bin/env bash
-
-xdg-terminal-exec --app-id='local.scripts.FzfMenu' -- bash -c "fzf </proc/$$/fd/0 >/proc/$$/fd/1"
