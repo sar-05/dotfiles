@@ -1,4 +1,4 @@
 # Yazi's flavors and plugins are managed by its package manager ya 
-yazi/.config/yazi/flavors/
-yazi/.config/yazi/plugins/
-yazi/.config/yazi/package.toml
+yazi/yazi/flavors/
+yazi/yazi/plugins/
+yazi/yazi/package.toml
