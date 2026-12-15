@@ -1,0 +1,5 @@
+HOME_FILES=(
+	.bash_logout
+	.bash_profile
+	.bashrc
+)

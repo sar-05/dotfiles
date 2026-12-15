@@ -1,0 +1,7 @@
+CONFIG_DIRS=(
+	yazi
+)
+
+BASH_DROP_IN_FILES=(
+	yazi.sh
+)

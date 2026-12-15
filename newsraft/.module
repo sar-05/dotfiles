@@ -1,0 +1,7 @@
+CONFIG_DIRS=(
+	newsraft
+)
+
+DESKTOP_FILES=(
+	newsraft.desktop
+)

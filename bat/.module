@@ -1,0 +1,7 @@
+CONFIG_DIRS=(
+	bat
+)
+
+BASH_DROP_IN_FILES=(
+	bat.sh
+)

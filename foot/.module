@@ -1,0 +1,9 @@
+CONFIG_DIRS=(
+	foot
+)
+
+DESKTOP_FILES=(
+	foot-server.desktop
+	foot.desktop
+	footclient.desktop
+)

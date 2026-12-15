@@ -1,0 +1,7 @@
+CONFIG_DIRS=(
+	git
+)
+
+BASH_DROP_IN_FILES=(
+	git.sh
+)
